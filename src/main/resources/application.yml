@@ -1,0 +1,17 @@
+server:
+  port: 9094
+
+spring:
+  application:
+    name: ORDER-SERVICE
+  profiles:
+    active: dev
+
+
+  mongodb:
+      host: localhost
+      port: 27017
+      database: orderdb
+      username: admin
+      password: admin123
+      authentication-database: admin
